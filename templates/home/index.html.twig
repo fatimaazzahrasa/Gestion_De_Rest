@@ -1,0 +1,27 @@
+
+{% extends 'base.html.twig' %}
+
+
+{% block title %}Accueil - Resto-Booking{% endblock %}
+
+
+{% block body %}
+
+    <div class="container text-center mt-5">
+        
+       
+        <h1>Bonjour et bienvenue !</h1>
+        
+        <p class="lead"> page d'accueil</p>
+
+        
+        {% if not app.user %}
+            <div class="mt-4">
+                <a href="{{ path('app_login') }}" class="btn btn-primary">Se Connecter</a>
+                <a href="{{ path('app_register') }}" class="btn btn-secondary">S'inscrire</a>
+            </div>
+        {% endif %}
+
+    </div>
+
+{% endblock %}
